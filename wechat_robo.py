@@ -17,8 +17,8 @@ import time
 from typing import Optional
 
 
-TARGET_CHAT_HINT = "蘸豆爽"
-DEFAULT_MENTION = "Ferry"
+TARGET_CHAT_HINT = "群名称"
+DEFAULT_MENTION = "群成员名称"
 DEFAULT_TEXT = "test"
 DEFAULT_COUNT = 1
 DEFAULT_INTERVAL_SECONDS = 0.05
